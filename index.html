@@ -24,39 +24,51 @@
   <div class="stagione" role="group" aria-label="Stagione">
     <button type="button" data-s="inverno">Inverno</button><button type="button" data-s="estate">Estate</button>
   </div>
-  <a class="tel" href="tel:+393936993137">393 6993137</a>
+  <a class="tel" href="tel:+393936993137" aria-label="Chiama il 393 6993137"><span class="num">393 6993137</span><span class="chiama">Chiama</span></a>
   <a class="cta" id="cta" href="#prenota" data-prenota>Prenota</a>
 </header>
 
 <div id="finestra" aria-hidden="true"><div id="mondo"></div></div>
 
+<!-- I testi stanno nella scena: sotto sci, alberi e seggiole, sopra la neve. data-lato dice da che parte sta il testo, la pista passa dall'altra. -->
 <main id="main">
   <section class="cima" id="cima">
     <h1><small>Rifugio</small> Son Forca <em>m 2235, Monte Cristallo</em></h1>
-    <div class="attacco testo">
-      <p class="w">Scendi dalla seggiovia di Rio Gere e la terrazza è lì. Siamo aperti dal 19 dicembre al 31 marzo, neve e meteo permettendo.</p>
-      <p class="e">Da Rio Gere sono un’ora e trentacinque a piedi, oppure ti siedi in seggiovia. Apriamo a giugno, le date del 2027 sono da confermare.</p>
+    <div class="attacco">
+      <p class="grande w"><span>Scendi e sei</span> <span>in terrazza</span></p><p class="grande e"><span>Sali a piedi</span> <span>o seduto</span></p>
+      <p class="nota w">La seggiovia arriva qui davanti. Aperto fino al 31 marzo, neve permettendo.</p>
+      <p class="nota e">Un’ora e 35 da Rio Gere, oppure in seggiovia. Apriamo a giugno, date da confermare.</p>
       <p class="azioni"><a class="bot" href="#prenota" data-prenota>Resta a dormire</a> <a class="link" href="#letti">Vedi i prezzi</a></p>
     </div>
   </section>
 
   <section id="terrazza">
-    <div class="testo">
-      <h2>Casunziei al sole</h2>
-      <p class="w">D’inverno si mangia al self service: prendi il vassoio, esci in terrazza e ti siedi dove c’è posto, scarponi compresi.</p>
-      <p class="e">D’estate resti seduto e veniamo noi al tavolo. La terrazza guarda la conca di Cortina, gli ombrelloni sono rossi.</p>
-      <p>In cucina ci sono casunziei, canederli e stinco di maiale. Per dolce, una fetta di strudel con parecchia panna.</p>
-      <p>Se tira vento si sta dentro, sulle sedie con il cuore intagliato nello schienale. Le fotografie e gli acquerelli alle pareti sono di Giulio Siorpaes.</p>
+    <div class="gruppo" data-lato="sx">
+      <h2><span class="grande w"><span>Si pranza</span> <span>con gli</span> <span>scarponi</span></span><span class="grande e"><span>Si pranza</span> <span>sotto gli</span> <span>ombrelloni</span></span></h2>
+      <p class="nota w">Prendi il vassoio ed esci al sole, dove c’è posto.</p>
+      <p class="nota e">D’estate resti seduto: veniamo noi al tavolo.</p>
+    </div>
+    <ul class="porte" aria-label="In cucina">
+    <li class="gruppo porta rossa" data-lato="sx"><p class="telo">Casunziei</p></li>
+    <li class="gruppo porta blu" data-lato="dx"><p class="telo">Canederli</p></li>
+    <li class="gruppo porta rossa" data-lato="sx"><p class="telo">Stinco</p><p class="nota">di maiale</p></li>
+    <li class="gruppo porta blu" data-lato="dx"><p class="telo">Strudel</p><p class="nota">con parecchia panna</p></li>
+    </ul>
+    <div class="gruppo" data-lato="sx">
+      <p class="grande"><span>Se tira</span> <span>vento,</span> <span>si entra</span></p>
+      <p class="nota">Sulle sedie con il cuore intagliato, tra gli acquerelli di Giulio Siorpaes.</p>
     </div>
   </section>
 
   <section id="letti">
-    <div class="testo largo">
-      <h2>Trentasei letti, tre docce</h2>
-      <p>Quattro cameroni a castello per 29 persone, due doppie e una tripla. I bagni sono in comune e l’acqua è calda. Lenzuola e asciugamani sono compresi.</p>
+    <div class="gruppo" data-lato="dx">
+      <h2><span class="grande"><span>Trentasei</span> <span>letti</span></span></h2>
+      <p class="nota">Quattro cameroni a castello, due doppie, una tripla.</p>
+    </div>
+    <div class="gruppo steso" data-lato="sx">
       <div class="tovaglia">
         <table>
-          <caption>Euro a persona, a notte. Tocca un prezzo per scegliere le date.</caption>
+          <caption>Euro a persona, a notte. Tocca un prezzo.</caption>
           <thead><tr><td></td><th scope="col">Mezza pensione</th><th scope="col">Con colazione</th><th scope="col">Solo letto</th></tr></thead>
           <tbody>
             <tr><th scope="row">Camerone</th><td><a href="#prenota" data-prenota data-stanza="dorm" data-pasti="mp" aria-label="Camerone, mezza pensione, 105 euro: scegli le date">105</a></td><td><a href="#prenota" data-prenota data-stanza="dorm" data-pasti="bb" aria-label="Camerone, con colazione, 78 euro: scegli le date">78</a></td><td><a href="#prenota" data-prenota data-stanza="dorm" data-pasti="solo" aria-label="Camerone, solo letto, 65 euro: scegli le date">65</a></td></tr>
@@ -64,58 +76,93 @@
             <tr><th scope="row">Doppia</th><td><a href="#prenota" data-prenota data-stanza="double" data-pasti="mp" aria-label="Doppia, mezza pensione, 125 euro: scegli le date">125</a></td><td><a href="#prenota" data-prenota data-stanza="double" data-pasti="bb" aria-label="Doppia, con colazione, 98 euro: scegli le date">98</a></td><td><a href="#prenota" data-prenota data-stanza="double" data-pasti="solo" aria-label="Doppia, solo letto, 85 euro: scegli le date">85</a></td></tr>
           </tbody>
         </table>
-        <p>Doppia per una persona sola: 75 euro in più. Tassa di soggiorno esclusa.</p>
-        <p class="e">Mezza pensione e colazione: 30% in meno fino a 7 anni, 20% in meno dai 7 ai 12.</p>
+        <p>Doppia per uno: 75 in più. Caparra: 25 a persona a notte, non rimborsabili. Tassa di soggiorno esclusa.</p>
+        <p class="e">Con i pasti, 30% in meno fino a 7 anni e 20% dai 7 ai 12.</p>
       </div>
-      <p>Si cena alle 19, solo con la mezza pensione: quattro primi e quattro secondi tra cui scegliere, insalata, dolce. La colazione è dalle 7.30 alle 8.15.</p>
-      <p><strong>Porta contanti.</strong> Quassù la linea per le carte a volte non c’è. Per fermare il letto chiediamo 25 euro a persona a notte, non rimborsabili.</p>
-      <p class="azioni"><a class="bot" href="#prenota" data-prenota>Scegli il tuo letto</a> <a class="link" href="tel:+393936993137">O telefona</a></p>
+    </div>
+    <div class="gruppo" data-lato="sx">
+      <p class="grande"><span>Tre docce</span> <span>calde</span></p>
+      <p class="nota">Bagni in comune. Lenzuola e asciugamani ci sono già.</p>
+    </div>
+    <div class="gruppo" data-lato="dx">
+      <p class="grande"><span>Cena</span> <span>alle sette</span></p>
+      <p class="nota">Con la mezza pensione: quattro primi, quattro secondi, insalata, dolce. Colazione dalle 7.30 alle 8.15.</p>
+    </div>
+    <div class="gruppo" data-lato="sx">
+      <p class="grande allarme"><span>Porta</span> <span>contanti</span></p>
+      <p class="nota">Quassù la linea per le carte a volte non c’è.</p>
+      <p class="azioni"><a class="bot" href="#prenota" data-prenota>Scegli il tuo letto</a></p>
     </div>
   </section>
 
   <section id="fuori">
-    <div class="testo">
-      <div class="w">
-        <h2>Si scende in due valli</h2>
-        <p>Da una parte Rio Gere, sulla pista che stai percorrendo. Dall’altra la Val Padeon, con la seggiovia che ti riporta a pochi metri dalla terrazza. Con il Faloria fanno 20 chilometri di piste.</p>
-        <ul class="piste">
-          <li><b class="rossa">73</b> Rio Gere</li>
-          <li><b class="rossa">70</b> Padeon</li>
-          <li><b class="rossa">71</b> Creste Bianche</li>
-          <li><b class="blu">72</b> Son Forca</li>
-        </ul>
-      </div>
-      <div class="e">
-        <h2>A piedi dalla porta</h2>
-        <dl class="passi">
-          <div><dt>Laghetto in Val Padeon</dt><dd>15 minuti</dd></div>
-          <div><dt>Passo Tre Croci, sentiero 203</dt><dd>1 ora</dd></div>
-          <div><dt>Forcella Zumelles e la galleria della Grande Guerra, andata e ritorno</dt><dd>1 h 45</dd></div>
-          <div><dt>Ospitale, lungo la Val Padeon</dt><dd>2 ore</dd></div>
-        </dl>
-        <p>Per le ferrate Marino Bianchi e Ivano Dibona conta due ore in più: la cabinovia di Staunies è chiusa e il canalone si sale a piedi.</p>
-        <p>In bici si può barare. Le seggiole di Rio Gere hanno il gancio per portarla su.</p>
-      </div>
+    <div class="gruppo w" data-lato="dx">
+      <h2><span class="grande"><span>Si scende</span> <span>in due valli</span></span></h2>
+      <p class="nota">Da Val Padeon torni su in seggiovia, a pochi metri dalla terrazza.</p>
+    </div>
+    <div class="gruppo w" data-lato="dx">
+      <ul class="piste">
+        <li><b class="rossa">73</b> Rio Gere</li>
+        <li><b class="rossa">70</b> Padeon</li>
+        <li><b class="rossa">71</b> Creste Bianche</li>
+        <li><b class="blu">72</b> Son Forca</li>
+      </ul>
+      <p class="nota">Con il Faloria, 20 chilometri.</p>
+    </div>
+    <div class="gruppo e" data-lato="dx">
+      <h2><span class="grande"><span>A piedi</span> <span>dalla porta</span></span></h2>
+      <p class="nota">Tempi dal rifugio.</p>
+    </div>
+    <div class="gruppo steso e" data-lato="sx">
+      <ul class="cartelli">
+        <li><span>Laghetto in Val Padeon</span> <b>15 min</b></li>
+        <li><span>Passo Tre Croci <i>203</i></span> <b>1 h</b></li>
+        <li><span>Forcella Zumelles <small>galleria della Grande Guerra, andata e ritorno</small></span> <b>1 h 45</b></li>
+        <li><span>Ospitale</span> <b>2 h</b></li>
+      </ul>
+    </div>
+    <div class="gruppo e" data-lato="sx">
+      <p class="grande"><span>La bici</span> <span>sale seduta</span></p>
+      <p class="nota">Le seggiole di Rio Gere hanno il gancio per portarla.</p>
+    </div>
+    <div class="gruppo e" data-lato="dx">
+      <p class="grande"><span>Ferrate:</span> <span>due ore extra</span></p>
+      <p class="nota">Per la Bianchi e la Dibona: la cabinovia di Staunies è chiusa, il canalone si sale a piedi.</p>
     </div>
   </section>
 
   <section id="famiglia">
-    <div class="testo">
-      <h2>Un oro olimpico in sala</h2>
-      <p>Il diploma appeso al legno è di Yvonne Rüegg, svizzera, oro ai Giochi di Squaw Valley del 1960. Roberto Siorpaes sciava in nazionale e poi ha allenato Alberto Tomba.</p>
-      <p>Nel 1961 Roberto rilevò questo rifugio, che allora si chiamava Baron Franchetti e aveva cinque anni, e lo ampliò un pezzo alla volta. Oggi lo manda avanti la figlia Tina, con il marito.</p>
+    <div class="gruppo" data-lato="sx">
+      <h2><span class="grande"><span>Un oro</span> <span>olimpico</span> <span>in sala</span></span></h2>
+      <p class="nota">Yvonne Rüegg, Squaw Valley 1960. Il diploma è appeso al legno.</p>
+    </div>
+    <div class="gruppo" data-lato="dx">
+      <p class="grande"><span>Roberto</span> <span>allenava</span> <span>Tomba</span></p>
+      <p class="nota">Siorpaes, ex nazionale di sci. Nel 1961 prese il rifugio Baron Franchetti e lo ampliò un pezzo alla volta.</p>
+    </div>
+    <div class="gruppo" data-lato="sx">
+      <p class="grande"><span>Adesso</span> <span>apre Tina</span></p>
+      <p class="nota">Sua figlia, con il marito.</p>
     </div>
   </section>
 
   <section id="riogere">
-    <div class="testo">
-      <h2>La seggiovia parte qui</h2>
-      <p>Da Cortina, passata la stazione delle corriere, gira a destra verso il Passo Tre Croci. Dopo le case di Alverà ci sono ancora 10 o 15 minuti di bosco, poi il parcheggio di Rio Gere. La seggiovia è a sinistra.</p>
-      <p class="w">Senza auto c’è lo skibus, oppure la funivia del Faloria dal centro e poi giù con gli sci fino a qui.</p>
-      <p class="e">Senza auto ci sono le corriere Dolomitibus e Cortina Express.</p>
-      <p>Se la seggiovia si ferma per maltempo non c’è un altro mezzo per salire o scendere. Nel dubbio, chiama prima.</p>
+    <div class="gruppo" data-lato="sx">
+      <h2><span class="grande"><span>La seggiovia</span> <span>parte qui</span></span></h2>
+      <p class="nota">Da Cortina verso il Passo Tre Croci. Dopo Alverà, 10 o 15 minuti di bosco: parcheggi, la seggiovia è a sinistra.</p>
+    </div>
+    <div class="gruppo" data-lato="dx">
+      <p class="grande"><span>Senza</span> <span>auto</span></p>
+      <p class="nota w">Skibus. Oppure la funivia del Faloria dal centro, poi giù con gli sci fin qui.</p>
+      <p class="nota e">Corriere Dolomitibus e Cortina Express.</p>
+    </div>
+    <div class="gruppo" data-lato="sx">
+      <p class="grande allarme"><span>Nel dubbio</span> <span>chiama</span></p>
+      <p class="nota">Con il maltempo la seggiovia si ferma, e non c’è un altro mezzo per salire o scendere.</p>
+    </div>
+    <div class="gruppo fondo" data-lato="sx">
       <address>
-        <a href="tel:+393936993137">+39 393 6993137</a>
+        <a class="telefono" href="tel:+393936993137">393 6993137</a>
         <a href="mailto:info@rifugiosonforca.it">info@rifugiosonforca.it</a>
         <a href="https://www.google.com/maps/dir/?api=1&amp;destination=46.5513,12.1896" target="_blank" rel="noopener">Strada per il parcheggio</a>
       </address>
@@ -124,9 +171,11 @@
   </section>
 </main>
 
+<div id="sopra" aria-hidden="true"><div id="mondo2"></div></div>
+
 <footer>
   <p>Rifugio Son Forca, località Grava di Stounìes, Cortina d’Ampezzo (BL). P. IVA 00298820259</p>
-  <p>Proposta grafica, non è il sito ufficiale: le prenotazioni non vengono registrate né inviate. Mappa dipinta sul rilievo vero, non in scala: quote Mapzen Terrain Tiles, piste e boschi © OpenStreetMap contributors.</p>
+  <p>Proposta grafica, non è il sito ufficiale: le prenotazioni non vengono registrate né inviate. Mappa dipinta sul rilievo vero, non in scala e con le curve adattate ai testi: quote Mapzen Terrain Tiles, piste e boschi © OpenStreetMap contributors.</p>
 </footer>
 <script src="assets/dati.js"></script>
 
@@ -134,7 +183,7 @@
   <canvas id="scene" aria-hidden="true"></canvas>
   <div id="spots"></div>
   <div class="top">
-    <a class="mappa" href="#cima" data-esci><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg>Torna alla mappa</a>
+    <a class="mappa" href="#cima" data-esci><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg><span class="lungo">Torna alla mappa</span><span class="corto">Mappa</span></a>
     <p class="alt" aria-hidden="true"><b id="alt">2235</b> m</p>
   </div>
   <div class="hero" id="hero">
@@ -142,6 +191,7 @@
     <p>Un letto a 2235 metri, all’arrivo della seggiovia di Rio Gere, sotto le pareti del Cristallo.</p>
     <button class="go" id="start" type="button">Scegli la notte</button>
   </div>
+  <p id="titolo" aria-hidden="true"></p>
   <div class="panel" id="panel" inert>
     <div class="steps" role="navigation" aria-label="Passi della prenotazione">
       <button type="button" data-go="notti">Notti</button><button type="button" data-go="letto">Letto</button><button type="button" data-go="cena">Cena</button><button type="button" data-go="conferma">Conferma</button>
